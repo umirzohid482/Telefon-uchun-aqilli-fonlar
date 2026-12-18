@@ -1,0 +1,6 @@
+{
+  "name": "Ilon O'yini",
+  "description": "Klassik va zamonaviy rejimli Ilon o'yini — tezlik, to'siqlar va rekordlar tizimi bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
